@@ -1,0 +1,6 @@
+.git
+*.exe
+coverage.out
+coverage
+*.png
+README.md
